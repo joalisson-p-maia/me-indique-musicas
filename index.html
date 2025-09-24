@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeMotive Music - Descubra Novas Músicas</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎶 Descubra Novas Músicas 🎶</h1>
+        <p>Selecione um estilo musical para ver recomendações:</p>
+        <select id="genreSelect" onchange="loadMusic()">
+            <option value="">-- Escolha um estilo --</option>
+        </select>
+        <div class="music-list" id="musicList">
+            <p>As recomendações aparecerão aqui...</p>
+        </div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>

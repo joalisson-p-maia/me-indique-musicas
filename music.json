@@ -1,0 +1,226 @@
+{
+  "Axé": [
+    {
+      "artist": "Ivete Sangalo",
+      "songs": [
+        "Sorte Grande",
+        "Arerê",
+        "Festa"
+      ]
+    },
+    {
+      "artist": "Claudia Leitte",
+      "songs": [
+        "Exttravasa",
+        "Beijar na Boca"
+      ]
+    },
+    {
+      "artist": "Chiclete com Banana",
+      "songs": [
+        "100% Você",
+        "Voa Voa"
+      ]
+    }
+  ],
+  "Arrocha": [
+    {
+      "artist": "Pablo",
+      "songs": [
+        "Porque Homem Não Chora",
+        "Bilu Bilu"
+      ]
+    },
+    {
+      "artist": "Nara Costa",
+      "songs": [
+        "Volta Logo",
+        "Chorando se Foi"
+      ]
+    }
+  ],
+  "Sertanejo": [
+    {
+      "artist": "Zezé Di Camargo & Luciano",
+      "songs": [
+        "É o Amor",
+        "Pão de Mel"
+      ]
+    },
+    {
+      "artist": "Jorge & Mateus",
+      "songs": [
+        "Pode Chorar",
+        "Amor Covarde"
+      ]
+    },
+    {
+      "artist": "Gusttavo Lima",
+      "songs": [
+        "Balada",
+        "Inventor dos Amores"
+      ]
+    }
+  ],
+  "Rock": [
+    {
+      "artist": "Legião Urbana",
+      "songs": [
+        "Tempo Perdido",
+        "Pais e Filhos"
+      ]
+    },
+    {
+      "artist": "Engenheiros do Hawaii",
+      "songs": [
+        "Infinita Highway",
+        "O Papa é Pop"
+      ]
+    },
+    {
+      "artist": "Titãs",
+      "songs": [
+        "Epitáfio",
+        "Sonífera Ilha"
+      ]
+    }
+  ],
+  "Pop": [
+    {
+      "artist": "Anitta",
+      "songs": [
+        "Show das Poderosas",
+        "Bang"
+      ]
+    },
+    {
+      "artist": "Ludmilla",
+      "songs": [
+        "Hoje",
+        "Cheguei"
+      ]
+    },
+    {
+      "artist": "Pabllo Vittar",
+      "songs": [
+        "K.O.",
+        "Corpo Sensual"
+      ]
+    }
+  ],
+  "Rap": [
+    {
+      "artist": "Emicida",
+      "songs": [
+        "Levanta e Anda",
+        "Passarinhos"
+      ]
+    },
+    {
+      "artist": "Racionais MC's",
+      "songs": [
+        "Diário de um Detento",
+        "Vida Loka"
+      ]
+    },
+    {
+      "artist": "Projota",
+      "songs": [
+        "Mulher",
+        "Ela Só Quer Paz"
+      ]
+    }
+  ],
+  "Pagode": [
+    {
+      "artist": "Exaltasamba",
+      "songs": [
+        "Tá Vendo Aquela Lua",
+        "Me Apaixonei Pela Pessoa Errada"
+      ]
+    },
+    {
+      "artist": "Sorriso Maroto",
+      "songs": [
+        "Sinais",
+        "Dependente"
+      ]
+    },
+    {
+      "artist": "Turma do Pagode",
+      "songs": [
+        "Lancinho",
+        "Camisa 10"
+      ]
+    }
+  ],
+  "Funk": [
+    {
+      "artist": "MC Kevinho",
+      "songs": [
+        "Olha a Explosão",
+        "Rabiola"
+      ]
+    },
+    {
+      "artist": "MC Livinho",
+      "songs": [
+        "Cheia de Marra",
+        "Fazer Falta"
+      ]
+    },
+    {
+      "artist": "Anitta",
+      "songs": [
+        "Vai Malandra",
+        "Show das Poderosas"
+      ]
+    }
+  ],
+  "Reggae": [
+    {
+      "artist": "Natiruts",
+      "songs": [
+        "Quero Ser Feliz Também",
+        "Liberdade Pra Dentro da Cabeça"
+      ]
+    },
+    {
+      "artist": "Planta & Raiz",
+      "songs": [
+        "Com Certeza",
+        "Aquele Lugar"
+      ]
+    },
+    {
+      "artist": "Bob Marley",
+      "songs": [
+        "One Love",
+        "No Woman No Cry"
+      ]
+    }
+  ],
+  "Gospel": [
+    {
+      "artist": "Aline Barros",
+      "songs": [
+        "Sonda-me, Usa-me",
+        "Ressuscita-me"
+      ]
+    },
+    {
+      "artist": "Fernandinho",
+      "songs": [
+        "Galileu",
+        "Faz Chover"
+      ]
+    },
+    {
+      "artist": "Diante do Trono",
+      "songs": [
+        "Preciso de Ti",
+        "Aclame ao Senhor"
+      ]
+    }
+  ]
+}
